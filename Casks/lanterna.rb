@@ -2,10 +2,10 @@
 # No zap stanza: the app keeps no persistent user files outside the app
 # bundle itself, so there is nothing to clean up on uninstall.
 cask "lanterna" do
-  version "0.11.2"
-  sha256 "97083e36c0beabfd3fe253f0e646820e633f84d920a360ddd09b72e13ed14560"
+  version "1.0.0"
+  sha256 "324aa2eaca85acd656276e4ce962df7f459c6842a3efe32bd041322a4df80063"
 
-  url "https://github.com/peacock0803sz/Lanterna/releases/download/v0.11.2/Lanterna-0.11.2.dmg",
+  url "https://github.com/peacock0803sz/Lanterna/releases/download/v1.0.0/Lanterna-1.0.0.dmg",
       verified: "github.com/peacock0803sz/Lanterna/"
   name "Lanterna"
   desc "List-style window switcher for macOS"
